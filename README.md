@@ -1,12 +1,11 @@
-# React + Vite
+# React + Vite Project
+For this assignment, I chose to setup with the second option using Vite.
+## What I Built
+- Set up a React app with Vite
+- Cleared the starter UI and added a new componet called Greeting in the src/ folder.
+- The app displays "Hello, React World!".
+## How to Use
+- `npm install`
+- `npm run dev`
+- Open your browser to the localhost address shown in the terminal.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
